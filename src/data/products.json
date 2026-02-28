@@ -1,0 +1,125 @@
+{
+  "payload": [
+    {
+      "id": 1,
+      "title": "Teclado Mecánico RGB",
+      "description": "Teclado mecánico con switches red y retroiluminación RGB",
+      "code": "TEC-001",
+      "price": 11,
+      "status": true,
+      "stock": 25,
+      "category": "Periféricos",
+      "thumbnails": [
+        "/img/tec-001-1.jpg",
+        "/img/tec-001-2.jpg"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Mouse Gamer 16000 DPI",
+      "description": "Mouse gamer ergonómico con sensor óptico de alta precisión",
+      "code": "MOU-002",
+      "price": 9500,
+      "status": true,
+      "stock": 40,
+      "category": "Periféricos",
+      "thumbnails": [
+        "/img/mou-002-1.jpg"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Auriculares Over-Ear",
+      "description": "Auriculares con cancelación de ruido y micrófono incorporado",
+      "code": "AUD-003",
+      "price": 22000,
+      "status": true,
+      "stock": 15,
+      "category": "Audio",
+      "thumbnails": [
+        "/img/aud-003-1.jpg",
+        "/img/aud-003-2.jpg"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Monitor 24'' Full HD",
+      "description": "Monitor LED 24 pulgadas resolución Full HD",
+      "code": "MON-004",
+      "price": 75000,
+      "status": true,
+      "stock": 10,
+      "category": "Monitores",
+      "thumbnails": [
+        "/img/mon-004-1.jpg"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Notebook 15.6'' i5",
+      "description": "Notebook con procesador Intel i5, 16GB RAM y SSD",
+      "code": "NOT-005",
+      "price": 550000,
+      "status": true,
+      "stock": 8,
+      "category": "Computación",
+      "thumbnails": [
+        "/img/not-005-1.jpg",
+        "/img/not-005-2.jpg"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Disco SSD 1TB",
+      "description": "Unidad de estado sólido de 1TB alta velocidad",
+      "code": "SSD-006",
+      "price": 68000,
+      "status": true,
+      "stock": 30,
+      "category": "Almacenamiento",
+      "thumbnails": [
+        "/img/ssd-006-1.jpg"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Memoria RAM 16GB DDR4",
+      "description": "Módulo de memoria RAM DDR4 16GB 3200MHz",
+      "code": "RAM-007",
+      "price": 42000,
+      "status": true,
+      "stock": 50,
+      "category": "Componentes",
+      "thumbnails": [
+        "/img/ram-007-1.jpg"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Placa de Video RTX 3060",
+      "description": "GPU NVIDIA RTX 3060 12GB GDDR6",
+      "code": "GPU-008",
+      "price": 420000,
+      "status": true,
+      "stock": 5,
+      "category": "Componentes",
+      "thumbnails": [
+        "/img/gpu-008-1.jpg",
+        "/img/gpu-008-2.jpg"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Fuente 750W Certificada",
+      "description": "Fuente de poder 750W certificación 80 Plus Gold",
+      "code": "PSU-009",
+      "price": 98000,
+      "status": true,
+      "stock": 12,
+      "category": "Componentes",
+      "thumbnails": [
+        "/img/psu-009-1.jpg"
+      ]
+    }
+  ]
+}
